@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aung Singh — Finance student at the University of Dhaka. Writing, thoughts, reading, and projects.">
+  <title>Aung Singh</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #171717;
+      --muted: #666;
+      --link: #164f9a;
+      --rule: #dedede;
+      --paper: #fff;
+      --measure: 680px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 17px;
+      line-height: 1.65;
+    }
+    main {
+      width: min(var(--measure), calc(100% - 40px));
+      margin: 58px auto 72px;
+    }
+    header {
+      margin-bottom: 36px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    h1 {
+      margin: 0 0 4px;
+      font-size: clamp(2.1rem, 7vw, 2.8rem);
+      line-height: 1.12;
+      font-weight:  normal;
+      letter-spacing: -1.2px;
+    }
+    .subtitle { margin: 0; color: var(--muted); font-size: 15px; }
+    h2 {
+      margin: 34px 0 8px;
+      font-size: 1.25rem;
+      font-weight: normal;
+    }
+    p { margin: 12px 0; }
+    a { color: var(--link); text-decoration: underline; text-underline-offset: 2px; }
+    a:hover { color: #0b3267; }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin: 0;
+      font-size: 15px;
+      white-space: nowrap;
+    }
+    nav a { color: var(--ink); text-decoration: none; }
+    nav a:hover { text-decoration: underline; }
+    .note { color: var(--muted); font-size: 15px; }
+    ul { padding-left: 22px; }
+    li { margin: 5px 0; }
+    footer {
+      margin-top: 48px;
+      padding-top: 14px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 14px;
+    }
+    @media (max-width: 520px) {
+      main { margin-top: 34px; }
+      body { font-size: 16px; }
+      header { align-items: flex-start; flex-direction: column; gap: 12px; }
+      nav { gap: 18px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <h1><a href="#" style="color: inherit; text-decoration: none;">Aung Singh</a></h1>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="writing.html">Writing</a>
+        <a href="projects.html">Projects</a>
+        <a href="thoughts.html">Thoughts</a>
+        <a href="books.html">Books</a>
+        <a href="links.html">Link</a>
+      </nav>
+    </header>
+
+    <p>
+      I am a sophomore studying Finance at the University of Dhaka. I'm interested
+      in artificial intelligence and how ideas turn into things that matter.
+    </p>
+    <p>
+      This is a place for things I write, ideas I explore, things I build, and books I read.
+    </p>
+    <p>Email: <a href="mailto:aungsingh.x@gmail.com">aungsingh.x@gmail.com</a></p>
+
+    <footer>
+      <a href="mailto:aungsingh.x@gmail.com">Email</a>
+      <span aria-hidden="true"> · </span>
+      <span>Aung Singh</span>
+    </footer>
+  </main>
+</body>
+</html>
